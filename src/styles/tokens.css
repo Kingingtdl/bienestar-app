@@ -1,0 +1,88 @@
+/* Paleta "calma" — verdes suaves, sin saturación agresiva.
+   Pensada para que incluso los días marcados en rojo/naranja
+   se vean amables, nunca alarmantes. */
+
+:root {
+  --bg: #F6F8F3;
+  --surface: #FFFFFF;
+  --surface-soft: #EEF3E7;
+
+  --text-main: #2E3A2A;
+  --text-soft: #6B7A63;
+  --text-faint: #9AA894;
+
+  --border: #DCE5D3;
+
+  --sage-50: #EAF3DE;
+  --sage-100: #D3E6BE;
+  --sage-300: #A9CE7F;
+  --sage-500: #78A84E;
+  --sage-700: #4E7A2E;
+
+  --amber-200: #F3D9A0;
+  --amber-400: #E0A94A;
+
+  --coral-200: #F0C4B6;
+  --coral-400: #DE8C74;
+
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 2px 10px rgba(46, 58, 42, 0.06);
+
+  --font-display: 'Quicksand', system-ui, sans-serif;
+  --font-body: 'Nunito Sans', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-main);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+input, textarea {
+  font-family: var(--font-body);
+}
+
+/* Foco visible para accesibilidad / navegación por teclado */
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--sage-500);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
