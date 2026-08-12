@@ -1,0 +1,1 @@
+{"name":"Mi día","short_name":"Mi día","description":"Registro diario personal","start_url":"/bienestar-app/","display":"standalone","background_color":"#F6F8F3","theme_color":"#78A84E","lang":"en","scope":"/bienestar-app/","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
